@@ -213,7 +213,17 @@ Testing included:
 
 The assistant was tested through multiple manual inputs to verify that the features worked as expected.
 
-## 10. Limitations and Future Scope
+## 10. Project Demo
+
+The following screenshots show the assistant running in the terminal and responding to user commands.
+
+### Main Assistant Demo
+![Mini Alexa Demo](screenshots/mini-alexa-demo.png)
+
+### Help Menu
+![Help Menu](screenshots/help-menu.png)
+
+## 11. Limitations and Future Scope
 
 The current version is intended as a basic offline virtual assistant. It has a few limitations:
 
@@ -226,13 +236,3 @@ The current version is intended as a basic offline virtual assistant. It has a f
 In the future, the project can be extended with voice-based interaction, a graphical user interface, improved command recognition and additional functionalities.
 
 ---
-
-**Project:** Virtual AI Assistant – Mini Alexa
-
-**Company:** Interno
-
-**Organization:** Nexbridge Technologies
-
-**Development Environment:** Visual Studio Code
-
-**Language:** Python
